@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#0D1117"
+    android:gravity="center">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="WhatsApp Ban 2027 💥"
+        android:textColor="#FF0000"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="30dp" />
+
+    <EditText
+        android:id="@+id/phoneInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Target Number (947xxxxxxxx)"
+        android:textColorHint="#888888"
+        android:textColor="#FFFFFF"
+        android:inputType="phone"
+        android:background="#161B22"
+        android:padding="16dp" />
+
+    <Button
+        android:id="@+id/banButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SEND REPORT"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#FF0000"
+        android:layout_marginTop="20dp"
+        android:padding="12dp" />
+
+</LinearLayout>
